@@ -15,7 +15,7 @@ An AI-powered bank statement analyzer. Upload your bank statement and get instan
 
 ## Tech Stack
 
-- **Frontend** — Streamlit
-- **AI** — Google Gemini 2.0 Flash via LangChain
-- **Charts** — Plotly
-- **OCR** — Tesseract
+- **Frontend** - Streamlit
+- **AI** - Google Gemini 2.0 Flash via LangChain
+- **Charts** - Plotly
+- **OCR** - Tesseract

@@ -269,7 +269,7 @@ pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tessera
 # ── Validate & load LLM ────────────────────────────────────────────────────────
 gemini_api_key = os.getenv("GEMINI_API_KEY")
 if not gemini_api_key:
-    st.error("⚠️  `GEMINI_API_KEY` not found in your `.env` file. Please add it and restart.")
+    st.error("`GEMINI_API_KEY` not found in your `.env` file. Please add it and restart.")
     st.stop()
 
 llm = ChatGoogleGenerativeAI(
