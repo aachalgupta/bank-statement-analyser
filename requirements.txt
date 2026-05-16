@@ -1,0 +1,17 @@
+streamlit
+plotly
+langchain
+langchain-core
+langchain-google-genai
+pandas
+nest_asyncio
+pillow
+pypdf
+docx2txt
+msoffcrypto-tool
+pytesseract
+python-dotenv
+numpy
+openpyxl
+langchain-text-splitters
+langchain.docstore
